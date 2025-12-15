@@ -201,3 +201,10 @@ span {
 .bt {
     font-size: 0.66rem;
 }
+button:disabled {
+    opacity: 0;
+    cursor: default;
+}
+button:not(:disabled) {
+    opacity: 1;
+}
