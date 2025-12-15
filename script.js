@@ -1,59 +1,49 @@
-one = document.querySelector('.one');
-two = document.querySelector('.two');
-three = document.querySelector('.three');
-four = document.querySelector('.four');
-five = document.querySelector('.five');
-six = document.querySelector('.six');
-seven = document.querySelector('.seven');
-eight = document.querySelector('.eight');
-nine = document.querySelector('.nine');
-zero = document.querySelector('.zero');
-plus = document.querySelector('.plus');
-minus = document.querySelector('.minus');
-multiply = document.querySelector('.multiply');
-divide = document.querySelector('.divide');
-equal = document.querySelector('.equal');
-reset = document.querySelector('.reset');
-dot = document.querySelector('.dot');
-del = document.querySelector('.del');
-display = document.querySelector('.display');
+const one = document.querySelector('.one');
+const two = document.querySelector('.two');
+const three = document.querySelector('.three');
+const four = document.querySelector('.four');
+const five = document.querySelector('.five');
+const six = document.querySelector('.six');
+const seven = document.querySelector('.seven');
+const eight = document.querySelector('.eight');
+const nine = document.querySelector('.nine');
+const zero = document.querySelector('.zero');
+const plus = document.querySelector('.plus');
+const minus = document.querySelector('.minus');
+const multiply = document.querySelector('.multiply');
+const divide = document.querySelector('.divide');
+const equal = document.querySelector('.equal');
+const reset = document.querySelector('.reset');
+const dot = document.querySelector('.dot');
+const del = document.querySelector('.del');
+const display = document.querySelector('.display');
 
 // Theme buttons
-theme1 = document.querySelector('.theme1');
-theme2 = document.querySelector('.theme2');
-theme3 = document.querySelector('.theme3');
-r = document.querySelector(':root');
-
-// main-bg
-main = document.querySelector('main');
-app = document.querySelector('.theFullAPP');
-// screen-bg
-middle = document.querySelector('.middlePart');
-// toggle-bg
-bottom = document.querySelector('.bottomPart');
-slider = document.querySelector('.slider');
-// key-bg
-button = document.querySelectorAll('button');
-buttonRed = document.querySelectorAll('.red');
-buttonGray = document.querySelectorAll('.gray');
-// text-primary
-all = document.querySelectorAll('*');
+const theme1 = document.querySelector('.theme1');
+const theme2 = document.querySelector('.theme2');
+const theme3 = document.querySelector('.theme3');
 
 
 theme1.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme2');
     theme1.style.opacity = '0';
+    theme1.disabled = true;
     theme2.style.opacity = '1';
+    theme2.disabled = false;
 });
 theme2.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme3');
     theme2.style.opacity = '0';
+    theme2.disabled = true;
     theme3.style.opacity = '1';
+    theme3.disabled = false;
 });
 theme3.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme1');
     theme3.style.opacity = '0';
+    theme3.disabled = true;
     theme1.style.opacity = '1';
+    theme1.disabled = false;
 });
 
 reset.addEventListener('click', () => {
