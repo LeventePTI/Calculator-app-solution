@@ -26,23 +26,17 @@ const theme3 = document.querySelector('.theme3');
 
 theme1.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme2');
-    theme1.style.opacity = '0';
     theme1.disabled = true;
-    theme2.style.opacity = '1';
     theme2.disabled = false;
 });
 theme2.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme3');
-    theme2.style.opacity = '0';
     theme2.disabled = true;
-    theme3.style.opacity = '1';
     theme3.disabled = false;
 });
 theme3.addEventListener('click', () => {
     document.documentElement.setAttribute('data-theme', 'theme1');
-    theme3.style.opacity = '0';
     theme3.disabled = true;
-    theme1.style.opacity = '1';
     theme1.disabled = false;
 });
 
