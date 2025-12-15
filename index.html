@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+    <link rel="stylesheet" href="./bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <title>Frontend Mentor | Calculator app</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution { font-size: 11px; text-align: center; }
+      .attribution a { color: hsl(228, 45%, 44%); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="theFullAPP">
+        <div class="topPart d-flex flex-row justify-content-between align-items-center">
+          <p class="m-0">calc</p>
+          <div class="d-flex flex-row align-items-end">
+            <span class="m-0 marginright">THEME</span>
+            <div class="d-flex flex-column">
+              <div class="d-flex flex-row justify-content-between align-items-center">
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+              </div>
+              <div class="slider">
+                <div class="d-flex flex-row justify-content-between align-items-center buttons">
+                  <button class="circles theme1"></button>
+                  <button class="circles theme2"></button>
+                  <button class="circles theme3"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="middlePart">
+          <div>
+            <p class="display">0</p>
+          </div>
+        </div>
+        <div class="bottomPart">
+          <div class="row mb-1">
+            <button type="button" class="col-3 p-0 seven">7</button>
+            <button type="button" class="col-3 p-0 eight">8</button>
+            <button type="button" class="col-3 p-0 nine">9</button>
+            <button type="button" class="del col-3 gray p-0 del bt">DEL</button>
+          </div>
+          <div class="row mb-1">
+            <button type="button" class="col-3 p-0 four">4</button>
+            <button type="button" class="col-3 p-0 five">5</button>
+            <button type="button" class="col-3 p-0 six">6</button>
+            <button type="button" class="col-3 p-0 plus">+</button>
+          </div>
+          <div class="row mb-1">
+            <button type="button" class="col-3 p-0 one">1</button>
+            <button type="button" class="col-3 p-0 two">2</button>
+            <button type="button" class="col-3 p-0 three">3</button>
+            <button type="button" class="col-3 p-0 minus">-</button>
+          </div>
+          <div class="row mb-1">
+            <button type="button" class="col-3 p-0 dot">.</button>
+            <button type="button" class="col-3 p-0 zero">0</button>
+            <button type="button" class="col-3 p-0 divide">/</button>
+            <button type="button" class="col-3 p-0 multiply">x</button>
+          </div>
+          <div class="row">
+            <button type="button" class="reset col-6 gray p-0 reset bt">RESET</button>
+            <button type="button" class="equal col-6 red p-0 equal bt">=</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
