@@ -169,7 +169,7 @@ button:hover {
   padding: 0;
   margin: 0;
   max-height: 2rem;
-  overflow-x: scroll;
+  overflow-x: hidden;
   overflow-y: hidden;
   font-size: 1.5rem;
 }
@@ -209,3 +209,4 @@ button:disabled {
 button:not(:disabled) {
   opacity: 1;
 }
+
