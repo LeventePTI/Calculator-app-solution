@@ -35,7 +35,7 @@ reset.addEventListener('click', () => {
 });
 numbers.forEach((button) => {
     button.addEventListener('click', () => {
-        if (display.textContent === 'Error' || display.textContent.length === 0) {
+        if (display.textContent === 'Error') {
             display.textContent = button.textContent;
         }
         else if (display.textContent.slice(-2) === ' 0') {
@@ -135,3 +135,4 @@ function parseDisplayText(displayText) {
     displayText = displayText.join('');
     return displayText;
 }
+
