@@ -1,42 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-    <link rel="stylesheet" href="./bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css">
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
     <title>Frontend Mentor | Calculator app</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
     <style>
-      .attribution { font-size: 11px; text-align: center; }
-      .attribution p { color: black; font-size: 0.75rem;}
-      .attribution a { color: hsl(228, 45%, 44%); text-decoration: none; }
-      .attribution a { font-size: 0.75rem;}
-      .attribution a:hover { color: hsl(0, 45%, 44%); text-decoration: none; }
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution p {
+        color: black;
+        font-size: 0.75rem;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+        text-decoration: none;
+      }
+      .attribution a {
+        font-size: 0.75rem;
+      }
+      .attribution a:hover {
+        color: hsl(0, 45%, 44%);
+        text-decoration: none;
+      }
     </style>
   </head>
   <body>
     <main>
       <div class="theFullAPP">
-        <div class="topPart d-flex flex-row justify-content-between align-items-center">
+        <div
+          class="topPart d-flex flex-row justify-content-between align-items-center"
+        >
           <p class="m-0">calc</p>
           <div class="d-flex flex-row align-items-end">
             <span class="m-0 marginright">THEME</span>
             <div class="d-flex flex-column">
-              <div class="d-flex flex-row justify-content-around align-items-center">
+              <div
+                class="d-flex flex-row justify-content-around align-items-center"
+              >
                 <span>1</span>
                 <span>2</span>
                 <span>3</span>
               </div>
               <div class="slider">
-                <div class="d-flex flex-row justify-content-between align-items-center buttons">
-                  <button class="circles theme1" aria-label="Theme 1" type="button"></button>
-                  <button class="circles theme2" aria-label="Theme 2" type="button" disabled></button>
-                  <button class="circles theme3" aria-label="Theme 3" type="button" disabled></button>
+                <div
+                  class="d-flex flex-row justify-content-between align-items-center buttons"
+                >
+                  <button
+                    class="circles theme1"
+                    aria-label="Theme 1"
+                    type="button"
+                  ></button>
+                  <button
+                    class="circles theme2"
+                    aria-label="Theme 2"
+                    type="button"
+                    disabled
+                  ></button>
+                  <button
+                    class="circles theme3"
+                    aria-label="Theme 3"
+                    type="button"
+                    disabled
+                  ></button>
                 </div>
               </div>
             </div>
@@ -49,41 +95,48 @@
         </div>
         <div class="bottomPart">
           <div class="row mb-1">
-            <button type="button" class="col-3 p-0 seven">7</button>
-            <button type="button" class="col-3 p-0 eight">8</button>
-            <button type="button" class="col-3 p-0 nine">9</button>
+            <button type="button" class="col-3 p-0 numbers">7</button>
+            <button type="button" class="col-3 p-0 numbers">8</button>
+            <button type="button" class="col-3 p-0 numbers">9</button>
             <button type="button" class="del col-3 gray p-0 del bt">DEL</button>
           </div>
           <div class="row mb-1">
-            <button type="button" class="col-3 p-0 four">4</button>
-            <button type="button" class="col-3 p-0 five">5</button>
-            <button type="button" class="col-3 p-0 six">6</button>
-            <button type="button" class="col-3 p-0 plus">+</button>
+            <button type="button" class="col-3 p-0 numbers">4</button>
+            <button type="button" class="col-3 p-0 numbers">5</button>
+            <button type="button" class="col-3 p-0 numbers">6</button>
+            <button type="button" class="col-3 p-0 operators">+</button>
           </div>
           <div class="row mb-1">
-            <button type="button" class="col-3 p-0 one">1</button>
-            <button type="button" class="col-3 p-0 two">2</button>
-            <button type="button" class="col-3 p-0 three">3</button>
-            <button type="button" class="col-3 p-0 minus">-</button>
+            <button type="button" class="col-3 p-0 numbers">1</button>
+            <button type="button" class="col-3 p-0 numbers">2</button>
+            <button type="button" class="col-3 p-0 numbers">3</button>
+            <button type="button" class="col-3 p-0 operators">-</button>
           </div>
           <div class="row mb-1">
             <button type="button" class="col-3 p-0 dot">.</button>
             <button type="button" class="col-3 p-0 zero">0</button>
-            <button type="button" class="col-3 p-0 divide">/</button>
-            <button type="button" class="col-3 p-0 multiply">x</button>
+            <button type="button" class="col-3 p-0 operators">/</button>
+            <button type="button" class="col-3 p-0 operators">x</button>
           </div>
           <div class="row">
-            <button type="button" class="reset col-6 gray p-0 reset bt">RESET</button>
-            <button type="button" class="equal col-6 red p-0 equal bt">=</button>
+            <button type="button" class="reset col-6 gray p-0 reset bt">
+              RESET
+            </button>
+            <button type="button" class="equal col-6 red p-0 equal bt">
+              =
+            </button>
           </div>
         </div>
       </div>
     </main>
 
-    
     <footer class="attribution">
-      <p class="mb-0">Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-      Coded by <a href="https://github.com/LeventePTI">LeventePTI</a>.</p>
+      <p class="mb-0">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="https://github.com/LeventePTI">LeventePTI</a>.
+      </p>
     </footer>
     <script src="script.js"></script>
   </body>
